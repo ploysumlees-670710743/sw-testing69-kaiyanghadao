@@ -1,10 +1,15 @@
 # นักสืบ Software Failure
 
-ระบบที่เลือก (ชื่อระบบและปีที่เกิดเหตุ)
+ระบบที่เลือก London Ambulance Service Failure (1992)
+ความล้มเหลวของระบบจัดสรรรถพยาบาลด้วยคอมพิวเตอร์(CAD) ในลอนดอน
 
-## 1 เกิดอะไรขึ้น
+## 1 เกิดอะไรขึ้น (670710743)
 
-รอเขียน
+เมื่อวันที่ 26 ตุลาคม ค.ศ.1992 ระบบ CAD ถูกนำมาใช้งานเต็มรูปแบบทั้งที่ซอฟแวร์ยังไม่สมบูรณ์ ระบบต้องพึ่งพาข้อมูลตำแหน่งและสถานะของรถพยาบาลที่มีความถูกต้องสูง แต่ในสถานการณ์จริงกลับเกิดความคลาดเคลื่อนล่าช้า ประชาชนโทรศัพท์ติดตามซ้ำจนเพิ่มภาระให้ระบบ
+
+วันที่ 27 ต.ค. LAS ถอยไปใช้ระบบกึ่งมือ
+
+ต่อมาวันที่ 4 พฤศจิกายน ค.ศ. 1992 ระบบคอมพิวเตอร์หยุดการทำงานจากข้อผิดพลาดในการเขียนโปรแกรม จึงต้องนำระบบสำรองที่ยังไม่ทดสอบมาใช้แทน และล้มเหลวเนื่องจากระบบสำรองทำงานแทนระบบหลักไม่ได้
 
 ## 2 ผลกระทบ
 
@@ -24,9 +29,11 @@
 
 ## แหล่งอ้างอิง
 
-ตัวอย่าง
-- CrowdStrike. (2024). External Technical Root Cause Analysis - Channel File 291.
+- South West Thames Regional Health Authority. (1993, February). Report of the inquiry into the London Ambulance Service. 
+https://www.dcs.gla.ac.uk/~johnson/teaching/safety/reports/las.pdf
+
+- Dalcher, D. (n.d.). Disaster in London: The LAS case study. Forensic Systems Research Group, School of Computing, South Bank University.
 
 ## การใช้ AI
 
-ตัวอย่าง ใช้ AI ช่วยค้นหาชื่อรายงานต้นทาง และช่วยอธิบายศัพท์ out-of-bounds read ...
+หัวข้อที่ 1 (670710743): ใช้ AI ค้นหาหัวข้อและช่วยในการแปลภาษาและสรุป insight ที่สำคัญ
